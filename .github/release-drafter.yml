@@ -46,7 +46,7 @@ categories:
         - patch
   - type: "version-resolver"
     semver-increment: "patch"
-change-template: "- [#$NUMBER] $TITLE - Thanks to @$AUTHOR!"
+change-template: "- [$CHANGE_REFERENCE] $CHANGE_TITLE - Thanks to @$CHANGE_AUTHOR!"
 change-title-escapes: '\<*_&'
 template: |
   ## Changes
